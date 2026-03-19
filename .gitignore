@@ -1,0 +1,45 @@
+# Локальные данные
+database/*.json
+uploads/*
+!uploads/.gitkeep
+
+# Логирование
+logs/
+*.log
+npm-debug.log*
+
+# Зависимости
+node_modules/
+
+# Окружение
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Сборка
+dist/
+build/
+android/
+!capacitor.config.json
+
+# Electron
+*.exe
+*.dmg
+*.AppImage
+*.deb
+
+# Временные файлы
+tmp/
+temp/
+.cache/
